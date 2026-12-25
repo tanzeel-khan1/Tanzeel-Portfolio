@@ -1,3 +1,4 @@
+import { BrowserPreview } from '../components/BrowserPreview'
 import { motion } from 'framer-motion'
 import { ArrowRight, Check } from 'lucide-react'
 import { profile } from '../content/portfolio'
@@ -8,73 +9,11 @@ import { Container } from '../components/ui/Container'
 
 const highlights = ['Premium Websites', 'Custom Systems', 'Client-focused', 'Fast Delivery']
 
-function BrowserPreview() {
-  return (
-    <div className="relative mx-auto w-full max-w-md lg:max-w-none">
-      <div className="animate-float relative rounded-[26px] bg-surface p-2 shadow-lift ring-1 ring-line">
-        <div className="overflow-hidden rounded-[18px] bg-surface-2 ring-1 ring-line">
-          <div className="flex items-center gap-1.5 border-b border-line bg-surface px-4 py-3">
-            <span className="h-2.5 w-2.5 rounded-full bg-surface-4 ring-1 ring-line" />
-            <span className="h-2.5 w-2.5 rounded-full bg-surface-4 ring-1 ring-line" />
-            <span className="h-2.5 w-2.5 rounded-full bg-surface-4 ring-1 ring-line" />
-            <div className="ml-2 flex-1 rounded-md bg-surface-2 px-3 py-1 font-mono text-[10px] text-subtle ring-1 ring-line">
-              tanzilbuilds.xyz
-            </div>
-          </div>
-
-          <div className="space-y-5 p-5 sm:p-6">
-            <div className="flex items-center justify-between">
-              <div className="flex items-center gap-2">
-                <div className="h-9 w-9 rounded-xl bg-accent" />
-                <div className="space-y-1.5">
-                  <div className="h-2 w-16 rounded-full bg-ink/70" />
-                  <div className="h-1.5 w-10 rounded-full bg-ink/25" />
-                </div>
-              </div>
-              <div className="flex gap-1.5">
-                <div className="h-2 w-7 rounded-full bg-ink/20" />
-                <div className="h-2 w-7 rounded-full bg-ink/20" />
-                <div className="h-2 w-7 rounded-full bg-ink/20" />
-              </div>
-            </div>
-
-            <div className="rounded-xl bg-[linear-gradient(140deg,var(--surface),var(--surface-3))] p-4 ring-1 ring-line">
-              <div className="h-2 w-16 rounded-full bg-accent/70" />
-              <div className="mt-3 h-3.5 w-4/5 rounded-full bg-ink/80" />
-              <div className="mt-2 h-3.5 w-3/5 rounded-full bg-ink/35" />
-              <div className="mt-4 flex gap-2">
-                <div className="h-7 w-20 rounded-full bg-accent" />
-                <div className="h-7 w-16 rounded-full bg-surface-4 ring-1 ring-line" />
-              </div>
-            </div>
-
-            <div className="grid grid-cols-3 gap-2">
-              {[0, 1, 2].map((i) => (
-                <div
-                  key={i}
-                  className="h-16 rounded-lg bg-surface ring-1 ring-line"
-                />
-              ))}
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div className="absolute -right-3 top-10 hidden rounded-full bg-surface px-3 py-1.5 font-mono text-[10px] uppercase tracking-[0.14em] text-muted shadow-soft ring-1 ring-line sm:block">
-        Websites
-      </div>
-      <div className="absolute -left-4 bottom-14 hidden rounded-full bg-surface px-3 py-1.5 font-mono text-[10px] uppercase tracking-[0.14em] text-muted shadow-soft ring-1 ring-line sm:block">
-        Systems
-      </div>
-    </div>
-  )
-}
-
 export function Hero() {
   const reduceMotion = useMedia('(prefers-reduced-motion: reduce)')
 
   return (
-    <section id="top" className="relative overflow-hidden">
+    <section id="top" className="relative overflow-hidden pt-[76px] sm:pt-[88px]">
       {!reduceMotion && (
         <div aria-hidden className="absolute inset-0">
           <div className="absolute inset-0 bg-gradient-to-b from-surface-2 via-page to-page" />
@@ -85,7 +24,7 @@ export function Hero() {
       )}
 
       <Container className="relative pb-20 pt-16 sm:pb-28 sm:pt-24">
-        <div className="grid items-center gap-10 sm:gap-14 lg:grid-cols-[1.05fr_0.95fr]">
+        <div className="grid grid-cols-1 items-center gap-10 sm:gap-14 lg:grid-cols-[1.05fr_0.95fr]">
           <motion.div
             variants={stagger}
             initial="hidden"
@@ -147,7 +86,7 @@ export function Hero() {
             initial="hidden"
             animate="show"
             transition={{ delay: 0.15 }}
-            className="relative"
+            className="relative min-w-0 lg:self-start lg:mt-14"
           >
             <div
               aria-hidden

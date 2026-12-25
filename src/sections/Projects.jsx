@@ -58,7 +58,7 @@ export function Projects() {
       <Container>
         <SectionHeading
           eyebrow="Selected Work"
-          title="Work that pays for itself."
+          title="More studio projects."
           desc="A look at websites and systems built to help businesses look credible, win clients, and work smarter."
         />
 
@@ -67,9 +67,9 @@ export function Projects() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, amount: 0.2 }}
-          className="mt-10 grid gap-4 md:grid-cols-2"
+          className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-3"
         >
-          {projects.map((p, i) => (
+          {projects.filter(p => !p.flagship).map((p, i) => (
             <motion.div key={p.title} variants={fadeUp}>
               <Card className="h-full p-0">
                 <ProjectMedia title={p.title} image={p.image} />

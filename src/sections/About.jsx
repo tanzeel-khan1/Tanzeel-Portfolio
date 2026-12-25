@@ -11,7 +11,7 @@ export function About() {
       <Container>
         <SectionHeading
           eyebrow="About"
-          title="A premium developer focused on your growth."
+          title="Behind tanzilBuilds."
           desc="I build websites that bring in customers and systems that make your business run smoother."
         />
 
@@ -35,7 +35,7 @@ export function About() {
               </div>
               <div>
                 <div className="text-sm font-semibold text-ink">{profile.name}</div>
-                <div className="mt-1 text-xs text-subtle">Developer</div>
+                <div className="mt-1 text-xs text-subtle">Founder & developer</div>
               </div>
             </div>
 

@@ -58,10 +58,10 @@ export function Contact() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, amount: 0.25 }}
-          className="mt-10 grid gap-4 lg:grid-cols-2"
+          className="mt-10 grid grid-cols-1 gap-4 lg:grid-cols-2"
         >
           <motion.div variants={fadeUp}>
-            <Card className="flex h-full flex-col p-7 sm:p-8">
+            <Card className="flex h-full flex-col p-4 min-[380px]:p-7 sm:p-8">
               <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
                 <div>
                   <div className="text-sm font-semibold text-ink">Project brief</div>
@@ -75,8 +75,8 @@ export function Contact() {
                 </span>
               </div>
 
-              <div className="mt-6 grid gap-3">
-                <label className="grid gap-2">
+              <div className="mt-6 grid grid-cols-1 gap-3">
+                <label className="grid grid-cols-1 gap-2">
                   <span className="text-xs font-medium text-muted">Name</span>
                   <input
                     type="text"
@@ -88,7 +88,7 @@ export function Contact() {
                     placeholder="Your name"
                   />
                 </label>
-                <label className="grid gap-2">
+                <label className="grid grid-cols-1 gap-2">
                   <span className="text-xs font-medium text-muted">Email</span>
                   <input
                     type="email"
@@ -101,7 +101,7 @@ export function Contact() {
                     inputMode="email"
                   />
                 </label>
-                <label className="grid gap-2">
+                <label className="grid grid-cols-1 gap-2">
                   <span className="text-xs font-medium text-muted">Message</span>
                   <textarea
                     name="message"
@@ -122,13 +122,13 @@ export function Contact() {
           </motion.div>
 
           <motion.div variants={fadeUp}>
-            <Card className="flex h-full flex-col p-7 sm:p-8">
+            <Card className="flex h-full flex-col p-4 min-[380px]:p-7 sm:p-8">
               <div className="text-sm font-semibold text-ink">Quick links</div>
               <p className="mt-2 text-sm leading-6 text-subtle">
                 Prefer direct contact? Choose your channel.
               </p>
 
-              <div className="mt-6 grid gap-3 sm:grid-cols-2">
+              <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2">
                 {socials.map(({ label, href, Icon }) => (
                   <a
                     key={label}

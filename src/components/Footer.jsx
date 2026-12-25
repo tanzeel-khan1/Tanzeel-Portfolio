@@ -27,15 +27,7 @@ export function Footer() {
       <Container className="relative py-14">
         <div className="grid gap-10 md:grid-cols-[1.5fr_1fr_auto]">
           <div>
-            <div className="flex items-center gap-3">
-              <Logo />
-              <div>
-                <div className="text-sm font-semibold text-ink">{profile.name}</div>
-                <div className="mt-0.5 text-xs text-subtle">
-                  Full-Stack Developer • Websites &amp; Business Systems
-                </div>
-              </div>
-            </div>
+            <Logo />
             <p className="mt-5 max-w-sm text-sm leading-6 text-muted">
               Premium websites that attract customers and custom systems that
               make daily work easier.

@@ -1,5 +1,5 @@
 export const profile = {
-  name: "Tanzil Builds",
+  name: "tanzilBuilds",
   title: " Full-Stack Developer",
   headline: "Websites that grow your business. Systems that simplify it.",
   intro:
@@ -57,11 +57,12 @@ export const projects = [
     demoUrl: "https://clothing-brand-demo-plum.vercel.app",
   },
   {
-    title: "Ranvola – Real Estate Workspace",
+    title: "Ravnola",
+    flagship: true,
     description:
       "An all-in-one workspace for real estate professionals to manage properties, clients, business operations, and collect client reviews through a public profile.",
     stack: ["SaaS", "Real Estate", "Client Reviews", "System"],
-    demoUrl: "http://ranvola.tanzilbuilds.xyz",
+    demoUrl: "http://landing.ranvola.tanzilbuilds.xyz",
     image: "ranvola.png",
   },
   {
@@ -75,12 +76,10 @@ export const projects = [
 ];
 
 export const services = [
-  "Business Websites",
-  "High-Converting Landing Pages",
-  "Booking & Enquiry Systems",
-  "Admin Dashboards",
-  "Customer Portals",
-  "Website Redesigns & Upgrades",
+  { title: "Websites", detail: "Show customers what you do with a fast business site or an online store." },
+  { title: "Landing pages", detail: "Give a campaign one clear goal, from booking a call to joining a waitlist." },
+  { title: "AI agents", detail: "Answer common questions, qualify leads and pass complex requests to your team." },
+  { title: "Custom systems", detail: "Manage bookings, orders and customer records in a dashboard built around your workflow." },
 ];
 
 export const differentiators = [

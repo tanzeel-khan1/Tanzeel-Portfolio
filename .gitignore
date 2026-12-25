@@ -1,6 +1,4 @@
 # Environment files
-.env
-.env.*
 !.env.example
 
 # Dependencies
@@ -25,3 +23,4 @@
 # Test and documentation (only if you don't want them on GitHub)
 /test
 /docs
+config.bat
